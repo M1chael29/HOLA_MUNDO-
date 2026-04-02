@@ -1,0 +1,12 @@
+<section class="reservas">
+  <h1>📅 Reservar Mesa</h1>
+
+  <form class="reserva-form" (ngSubmit)="guardarReserva(form)" #form="ngForm">
+    <input type="text" name="nombre" ngModel placeholder="Nombre">
+    <input type="date" name="fecha" ngModel>
+    <input type="time" name="hora" ngModel>
+    <input type="number" name="personas" ngModel placeholder="Personas">
+    
+    <button type="submit">Reservar</button>
+  </form>
+</section>

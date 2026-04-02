@@ -1,0 +1,29 @@
+.contact {
+  text-align: center;
+  padding: 40px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  width: 250px;
+}
+
+button {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}

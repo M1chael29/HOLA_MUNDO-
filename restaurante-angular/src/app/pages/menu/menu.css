@@ -1,0 +1,29 @@
+.menu {
+  text-align: center;
+  padding: 40px;
+}
+
+.menu-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu-card {
+  background: #f4f4f4;
+  padding: 20px;
+  width: 220px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.menu-card span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: orange;
+}

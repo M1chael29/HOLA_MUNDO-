@@ -1,0 +1,24 @@
+.reservas {
+  text-align: center;
+  padding: 40px;
+}
+
+.reserva-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.reserva-form input {
+  padding: 10px;
+  width: 250px;
+}
+
+.reserva-form button {
+  background: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
